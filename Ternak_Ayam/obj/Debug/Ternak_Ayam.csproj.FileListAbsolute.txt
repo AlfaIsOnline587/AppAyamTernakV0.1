@@ -14,3 +14,28 @@ D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Kadang.FrmDataKadang.res
 D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmDataPegawai.resources
 D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmRiwayatAkses.resources
 D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmBackupData.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.csprojResolveAssemblyReference.cache
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.exe
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.pdb
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\Database\DbTernakAyam.db
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\Database\schema.sql
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\Ternak_Ayam.exe.config
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\Ternak_Ayam.exe
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\Ternak_Ayam.pdb
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\mscorlib.dll
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\System.Data.SQLite.dll
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\System.Data.SQLite.xml
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\normidna.nlp
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\normnfc.nlp
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\normnfd.nlp
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\normnfkc.nlp
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\bin\Debug\normnfkd.nlp
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.Properties.Resources.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmBackupData.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmDataPegawai.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmRiwayatAkses.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Ayam.FrmDataAyam.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.FrmLogin.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.FrmMainDashboard.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Kadang.FrmDataKadang.resources
+C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.csproj.GenerateResource.Cache
