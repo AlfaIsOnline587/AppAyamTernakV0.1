@@ -1,0 +1,16 @@
+D:\AppTernakAyam\Ternak_Ayam\bin\Debug\Ternak_Ayam.exe.config
+D:\AppTernakAyam\Ternak_Ayam\bin\Debug\Ternak_Ayam.exe
+D:\AppTernakAyam\Ternak_Ayam\bin\Debug\Ternak_Ayam.pdb
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.csproj.AssemblyReference.cache
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.Properties.Resources.resources
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.csproj.GenerateResource.cache
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.csproj.CoreCompileInputs.cache
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.exe
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.pdb
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.FrmLogin.resources
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.FrmMainDashboard.resources
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Ayam.FrmDataAyam.resources
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Kadang.FrmDataKadang.resources
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmDataPegawai.resources
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmRiwayatAkses.resources
+D:\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmBackupData.resources

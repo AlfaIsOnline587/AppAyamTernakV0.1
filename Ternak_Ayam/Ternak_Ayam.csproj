@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{05DA9ED2-810A-4686-8CDB-EA6683462631}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Ternak_Ayam</RootNamespace>
+    <AssemblyName>Ternak_Ayam</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Config\DbConnetion.cs" />
+    <Compile Include="Config\UserSession.cs" />
+    <Compile Include="Controller\AuthController.cs" />
+    <Compile Include="Controller\AyamController.cs" />
+    <Compile Include="Controller\BackupController.cs" />
+    <Compile Include="Controller\KandangController.cs" />
+    <Compile Include="Controller\PegawaiController.cs" />
+    <Compile Include="Models\Entity\Ayam.cs" />
+    <Compile Include="Models\Entity\Kandang.cs" />
+    <Compile Include="Models\Entity\Pegawai.cs" />
+    <Compile Include="Models\Entity\RiwayatAkses.cs" />
+    <Compile Include="Models\Repository\AyamRepository.cs" />
+    <Compile Include="Models\Repository\BackupRepository.cs" />
+    <Compile Include="Models\Repository\KandangRepository.cs" />
+    <Compile Include="Models\Repository\PegawaiRepository.cs" />
+    <Compile Include="Models\Repository\RiwayatAksesRepository.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="View\Admin\FrmBackupData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Admin\FrmBackupData.Designer.cs">
+      <DependentUpon>FrmBackupData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Admin\FrmDataPegawai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Admin\FrmDataPegawai.Designer.cs">
+      <DependentUpon>FrmDataPegawai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Admin\FrmEntryDataPegawai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Admin\FrmEntryDataPegawai.Designer.cs">
+      <DependentUpon>FrmEntryDataPegawai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Admin\FrmRiwayatAkses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Admin\FrmRiwayatAkses.Designer.cs">
+      <DependentUpon>FrmRiwayatAkses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Ayam\FrmDataAyam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Ayam\FrmDataAyam.Designer.cs">
+      <DependentUpon>FrmDataAyam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Ayam\FrmEntryDataAyam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Ayam\FrmEntryDataAyam.Designer.cs">
+      <DependentUpon>FrmEntryDataAyam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmBeranda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmBeranda.Designer.cs">
+      <DependentUpon>FrmBeranda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmLogin.Designer.cs">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmMainDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmMainDashboard.Designer.cs">
+      <DependentUpon>FrmMainDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Kadang\FrmDataKadang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Kadang\FrmDataKadang.Designer.cs">
+      <DependentUpon>FrmDataKadang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Kadang\FrmEntryDataKadang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Kadang\FrmEntryDataKadang.Designer.cs">
+      <DependentUpon>FrmEntryDataKadang.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="View\Admin\FrmBackupData.resx">
+      <DependentUpon>FrmBackupData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Admin\FrmDataPegawai.resx">
+      <DependentUpon>FrmDataPegawai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Admin\FrmRiwayatAkses.resx">
+      <DependentUpon>FrmRiwayatAkses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Ayam\FrmDataAyam.resx">
+      <DependentUpon>FrmDataAyam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmLogin.resx">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmMainDashboard.resx">
+      <DependentUpon>FrmMainDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Kadang\FrmDataKadang.resx">
+      <DependentUpon>FrmDataKadang.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\anonymous.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\database3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\history.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backup.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
