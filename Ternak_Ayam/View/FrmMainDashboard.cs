@@ -8,9 +8,10 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Ternak_Ayam.Config;
+using Ternak_Ayam.View.Admin;
 using Ternak_Ayam.View.Ayam;
 using Ternak_Ayam.View.Kadang;
-using Ternak_Ayam.View.Admin;
 
 namespace Ternak_Ayam.View
 {
@@ -21,9 +22,21 @@ namespace Ternak_Ayam.View
         public FrmMainDashboard()
         {
             InitializeComponent();
-            frmLogin = new FrmLogin();
             Tampilan(new FrmBeranda());
-        
+
+            if (UserSession.IsLoggedIn)
+            {
+                LblPegawai.Text = UserSession.CurrentUser.Nama;
+
+                // membatasi akses 
+                if (UserSession.CurrentUser.Jabatan != "Admin")
+                {
+                    BtnBackupData.Enabled = false;
+                    BtnPegawai.Enabled = false;
+                    BtnRiwayatAkses.Enabled = false;
+                }
+            }
+
         }
 
         private void Tampilan(Form Contents)
@@ -43,6 +56,8 @@ namespace Ternak_Ayam.View
 
             if (LogoutKomfimasi == DialogResult.Yes)
             {
+                UserSession.Clear();
+                FrmLogin frmLogin = new FrmLogin();
                 frmLogin.Show();
                 this.Close();
             }
@@ -78,6 +93,6 @@ namespace Ternak_Ayam.View
             Tampilan(new FrmBackupData());
         }
 
-      
+
     }
 }
