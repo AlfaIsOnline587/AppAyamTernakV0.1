@@ -6,7 +6,14 @@ using System.Threading.Tasks;
 
 namespace Ternak_Ayam.Models.Entity
 {
-    internal class RiwayatAkses
+    public class RiwayatAkses
     {
+        public int ID_Riwayat { get; set; }
+        public string Waktu_akses { get; set; } = string.Empty;
+        public string ID_Pegawai { get; set; } = string.Empty;
+
+        public Pegawai Pegawai { get; set; }
+
     }
+
 }
