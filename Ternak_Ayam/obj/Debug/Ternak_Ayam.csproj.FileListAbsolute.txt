@@ -39,3 +39,24 @@ C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\
 C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.FrmMainDashboard.resources
 C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Kadang.FrmDataKadang.resources
 C:\amikom\Semester 3\Pemrograman Lanjut\FINAL PROJECT\AppTernakAyam\Ternak_Ayam\obj\Debug\Ternak_Ayam.csproj.GenerateResource.Cache
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.csproj.AssemblyReference.cache
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.Properties.Resources.resources
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmBackupData.resources
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmDataPegawai.resources
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Admin.FrmRiwayatAkses.resources
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Ayam.FrmDataAyam.resources
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.FrmLogin.resources
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.FrmMainDashboard.resources
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.View.Kadang.FrmDataKadang.resources
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.csproj.GenerateResource.cache
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.csproj.CoreCompileInputs.cache
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.exe
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_Ayam.pdb
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\bin\Debug\Database\DbTernakAyam.db
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\bin\Debug\Database\schema.sql
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\bin\Debug\Ternak_Ayam.exe.config
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\bin\Debug\Ternak_Ayam.exe
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\bin\Debug\Ternak_Ayam.pdb
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\bin\Debug\System.Data.SQLite.dll
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\bin\Debug\System.Data.SQLite.xml
+D:\Tugas_kelompok\AppAyamTernakV0.1\Ternak_Ayam\obj\Debug\Ternak_A.A41E9263.Up2Date
