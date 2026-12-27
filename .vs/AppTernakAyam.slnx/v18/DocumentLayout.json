@@ -3,44 +3,16 @@
   "WorkspaceRootPath": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\models\\repository\\ayamrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\models\\repository\\ayamrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
       "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\database\\dbternakayam.db||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\database\\dbternakayam.db||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\view\\admin\\frmdatapegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\view\\admin\\frmdatapegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\view\\admin\\frmdatapegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\view\\admin\\frmdatapegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\models\\repository\\pegawairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|D:\\Tugas_kelompok\\AppAyamTernakV0.1\\ternak_ayam\\models\\repository\\pegawairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\models\\repository\\pegawairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\controller\\pegawaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\controller\\pegawaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\view\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\view\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\view\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\view\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\view\\frmberanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\view\\frmberanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\view\\frmberanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|solutionrelative:ternak_ayam\\view\\frmberanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{05DA9ED2-810A-4686-8CDB-EA6683462631}|Ternak_Ayam\\Ternak_Ayam.csproj|d:\\tugas_kelompok\\appayamternakv0.1\\ternak_ayam\\database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
@@ -57,142 +29,48 @@
           "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "FrmLogin.cs",
-              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\FrmLogin.cs",
-              "RelativeDocumentMoniker": "Ternak_Ayam\\View\\FrmLogin.cs",
-              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\FrmLogin.cs",
-              "RelativeToolTip": "Ternak_Ayam\\View\\FrmLogin.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T22:49:38.985Z",
-              "IsPinned": true,
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "schema.sql ",
               "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Database\\schema.sql",
               "RelativeDocumentMoniker": "Ternak_Ayam\\Database\\schema.sql",
               "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Database\\schema.sql",
               "RelativeToolTip": "Ternak_Ayam\\Database\\schema.sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-12-27T22:59:42.416Z",
+              "WhenOpened": "2026-12-27T23:06:59.914Z",
               "EditorCaption": "",
               "OwnerCaption": "%2 "
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DbTernakAyam.db",
-              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Database\\DbTernakAyam.db",
-              "RelativeDocumentMoniker": "Ternak_Ayam\\Database\\DbTernakAyam.db",
-              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Database\\DbTernakAyam.db",
-              "RelativeToolTip": "Ternak_Ayam\\Database\\DbTernakAyam.db",
-              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGHSURBVDhPjZPNSxtBGIefXTcSYlv2T1CKWAVFSgsVvClCexBEqteK5yJEl22gheLBD4KCIPpneGwp4hcKNdQqiGDxkNBW8WI\u002BDtltkp2Ml\u002B6iO8b4wMB8/N6HeWFG4z8J20qDbPbXKlrGqzKUTCaPgi0pZTBP2FOyXC7XHAl7Sk5//pSzLKs7KAL0m4t6vBsbNx83RTdvSh4sME2T1ZVlXNc1DV1uhs\u002BVFtZ3f8hvOymlFb8dv065wclZhq/b\u002B2Rzea6yOda\u002BbPHz\u002BDQcC1AEhq7jOC4vutp52d2B4zoYhhILUE48IahUyoiqoCoEXqWC54lwLEARlEolNGBrL8XG7nc0DVIHhzjuv3AU7hI873zGyOAATx7FEJ7g4vKc33//MLe4xOmvs3BcFfgMvenndV8vhXyBmY82\u002BWyWaLQxHKstACgWHQwd3sctIpGGWy/X515BW\u002BtTPsQn6O15xcLcDC3N6le5VwDQFIsx\u002BnY4vB1QV1APzZ8k7Mk0aOod70RmZucXWgCuAZnTw6qHi\u002BiqAAAAAElFTkSuQmCC",
-              "WhenOpened": "2026-12-27T22:59:37.647Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FrmLogin.cs [Design]",
-              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\FrmLogin.cs",
-              "RelativeDocumentMoniker": "Ternak_Ayam\\View\\FrmLogin.cs",
-              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\FrmLogin.cs [Design]",
-              "RelativeToolTip": "Ternak_Ayam\\View\\FrmLogin.cs [Design]",
+              "DocumentIndex": 0,
+              "Title": "AyamRepository.cs",
+              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Models\\Repository\\AyamRepository.cs",
+              "RelativeDocumentMoniker": "Ternak_Ayam\\Models\\Repository\\AyamRepository.cs",
+              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Models\\Repository\\AyamRepository.cs",
+              "RelativeToolTip": "Ternak_Ayam\\Models\\Repository\\AyamRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwC0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T22:49:36.272Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PegawaiController.cs",
-              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Controller\\PegawaiController.cs",
-              "RelativeDocumentMoniker": "Ternak_Ayam\\Controller\\PegawaiController.cs",
-              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Controller\\PegawaiController.cs",
-              "RelativeToolTip": "Ternak_Ayam\\Controller\\PegawaiController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBgAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T22:48:39.808Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FrmDataPegawai.cs",
-              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\Admin\\FrmDataPegawai.cs",
-              "RelativeDocumentMoniker": "Ternak_Ayam\\View\\Admin\\FrmDataPegawai.cs",
-              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\Admin\\FrmDataPegawai.cs",
-              "RelativeToolTip": "Ternak_Ayam\\View\\Admin\\FrmDataPegawai.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBQAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T22:43:07.809Z",
+              "WhenOpened": "2026-12-27T23:05:11.611Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "FrmDataPegawai.cs [Design]",
-              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\Admin\\FrmDataPegawai.cs",
-              "RelativeDocumentMoniker": "Ternak_Ayam\\View\\Admin\\FrmDataPegawai.cs",
-              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\Admin\\FrmDataPegawai.cs [Design]",
-              "RelativeToolTip": "Ternak_Ayam\\View\\Admin\\FrmDataPegawai.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T22:43:02.322Z",
-              "EditorCaption": " [Design]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "PegawaiRepository.cs",
               "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Models\\Repository\\PegawaiRepository.cs",
               "RelativeDocumentMoniker": "Ternak_Ayam\\Models\\Repository\\PegawaiRepository.cs",
               "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\Models\\Repository\\PegawaiRepository.cs",
               "RelativeToolTip": "Ternak_Ayam\\Models\\Repository\\PegawaiRepository.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAowEsAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAuwKwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-27T22:55:33.098Z",
               "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "FrmBeranda.cs",
-              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\FrmBeranda.cs",
-              "RelativeDocumentMoniker": "Ternak_Ayam\\View\\FrmBeranda.cs",
-              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\FrmBeranda.cs",
-              "RelativeToolTip": "Ternak_Ayam\\View\\FrmBeranda.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T22:41:04.855Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "FrmBeranda.cs [Design]",
-              "DocumentMoniker": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\FrmBeranda.cs",
-              "RelativeDocumentMoniker": "Ternak_Ayam\\View\\FrmBeranda.cs",
-              "ToolTip": "D:\\Tugas_kelompok\\AppAyamTernakV0.1\\Ternak_Ayam\\View\\FrmBeranda.cs [Design]",
-              "RelativeToolTip": "Ternak_Ayam\\View\\FrmBeranda.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-27T22:40:58.599Z",
-              "EditorCaption": " [Design]",
               "OwnerCaption": "%2"
             }
           ]
