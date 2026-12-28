@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Ternak_Ayam.Controller;
 
 namespace Ternak_Ayam.View
 {
@@ -15,6 +16,15 @@ namespace Ternak_Ayam.View
         public FrmBeranda()
         {
             InitializeComponent();
+            InisiasiTampilanBeranda();
+        }
+
+        private void InisiasiTampilanBeranda()
+        {
+            var databeranda = new BerandaController();
+
+            int totalPegawai = databeranda.GetTotalPegawai();
+            lblTotalPegawai.Text = totalPegawai.ToString();
         }
     }
 }

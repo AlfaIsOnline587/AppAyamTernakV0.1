@@ -55,6 +55,7 @@
     <Compile Include="Controller\AuthController.cs" />
     <Compile Include="Controller\AyamController.cs" />
     <Compile Include="Controller\BackupController.cs" />
+    <Compile Include="Controller\BerandaController.cs" />
     <Compile Include="Controller\KandangController.cs" />
     <Compile Include="Controller\PegawaiController.cs" />
     <Compile Include="Models\Entity\Ayam.cs" />

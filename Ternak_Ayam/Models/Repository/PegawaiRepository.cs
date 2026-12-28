@@ -158,9 +158,20 @@ namespace Ternak_Ayam.Models.Repository
                     return cmd.ExecuteNonQuery();
                 }
             }
+        // JUmlah Pegawai
+        public int GetTotalPegawai()
+        {
+            string sql = "SELECT COUNT(*) FROM Pegawai;";
 
-            // Helper mapping reader -> object Pegawai
-            private Pegawai MapReaderToPegawai(SQLiteDataReader reader)
+            using (SQLiteConnection conn = DbConnetion.GetOpenConnection())
+            using (SQLiteCommand cmd = new SQLiteCommand(sql, conn))
+            {
+                return Convert.ToInt32(cmd.ExecuteScalar());
+            }
+        }
+
+        // Helper mapping reader -> object Pegawai
+        private Pegawai MapReaderToPegawai(SQLiteDataReader reader)
             {
                 return new Pegawai
                 {
