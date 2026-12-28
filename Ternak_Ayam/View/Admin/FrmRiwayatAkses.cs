@@ -7,6 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Ternak_Ayam.Controller;
+using Ternak_Ayam.Models.Entity;
 
 namespace Ternak_Ayam.View.Admin
 {
@@ -15,8 +17,20 @@ namespace Ternak_Ayam.View.Admin
         public FrmRiwayatAkses()
         {
             InitializeComponent();
+            InisialisasiListView();
         }
 
+        private void InisialisasiListView()
+        {
+            var datariwayatakses = new AuthController();
+
+            List<RiwayatAkses> daftarriwayatakses = datariwayatakses.ReadAll();
+
+
+            dgvRiwayat.DataSource = null;
+            dgvRiwayat.DataSource = daftarriwayatakses;
+
+        }
 
     }
 }

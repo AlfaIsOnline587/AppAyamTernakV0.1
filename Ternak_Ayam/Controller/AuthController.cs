@@ -11,12 +11,14 @@ namespace Ternak_Ayam.Controller
 {
     public class AuthController
     {
-            private readonly PegawaiRepository _repo;
+        private readonly PegawaiRepository _repo_pegawai;
+        private readonly RiwayatAksesRepository _repo_riwayatakses;
 
-            public AuthController()
-            {
-                _repo = new PegawaiRepository();
-            }
+        public AuthController()
+        {
+            _repo_pegawai = new PegawaiRepository();
+            _repo_riwayatakses = new RiwayatAksesRepository();
+        }
 
         // LOGIN - Dipakai di FrmLogin
         public Pegawai Login(string nama, string password, out string message)
@@ -29,7 +31,7 @@ namespace Ternak_Ayam.Controller
 
             try
             {
-                Pegawai user = _repo.Login(nama.Trim(), password);
+                Pegawai user = _repo_pegawai.Login(nama.Trim(), password);
                 if (user == null)
                 {
                     message = "Nama atau Password salah.";
@@ -44,6 +46,13 @@ namespace Ternak_Ayam.Controller
                 message = "Gagal melakukan login: " + ex.Message;
                 return null;
             }
+        }
+
+        // 
+        public List<RiwayatAkses> ReadAll()
+        {
+            return _repo_riwayatakses.ReadAll();
+
         }
     }
 }
