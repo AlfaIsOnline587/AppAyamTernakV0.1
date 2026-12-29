@@ -29,6 +29,17 @@ namespace Ternak_Ayam.Models.Repository
 
             return list;
         }
+        //Jumlah Kandang
+        public int GetTotalKandang()
+        {
+            string sql = "SELECT COUNT(*) FROM Kandang;";
+
+            using (SQLiteConnection conn = DbConnetion.GetOpenConnection())
+            using (SQLiteCommand cmd = new SQLiteCommand(sql, conn))
+            {
+                return Convert.ToInt32(cmd.ExecuteScalar());
+            }
+        }
 
         // Helper mapping reader -> object Pegawai
         private Kandang MapReaderToKandang(SQLiteDataReader reader)

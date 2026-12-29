@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using Ternak_Ayam.Controller;
+using Ternak_Ayam.Models.Entity;
 
 namespace Ternak_Ayam.View
 {
@@ -21,10 +22,16 @@ namespace Ternak_Ayam.View
 
         private void InisiasiTampilanBeranda()
         {
-            var databeranda = new BerandaController();
+            lblTotalPegawai.Text = new BerandaController().GetTotalPegawai().ToString();
+            lblTotalAyam.Text = new BerandaController().GetTotalAyam().ToString();
+            lblTotalKandang.Text = new BerandaController().GetTotalKandang().ToString();
+            lblAyamSakit.Text=new BerandaController().GetTotalAyamSakit().ToString();
 
-            int totalPegawai = databeranda.GetTotalPegawai();
-            lblTotalPegawai.Text = totalPegawai.ToString();
+            var dataAkses = new BerandaController();
+
+            List<RiwayatAkses> daftarRiwayatAkses = dataAkses.GetToAksesNew();
+            dgvAktivitas.DataSource = null;
+            dgvAktivitas.DataSource= daftarRiwayatAkses;
         }
     }
 }

@@ -58,6 +58,12 @@
     <Compile Include="Controller\BerandaController.cs" />
     <Compile Include="Controller\KandangController.cs" />
     <Compile Include="Controller\PegawaiController.cs" />
+    <Compile Include="CrackHelper.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CrackHelper.Designer.cs">
+      <DependentUpon>CrackHelper.cs</DependentUpon>
+    </Compile>
     <Compile Include="Models\Entity\Ayam.cs" />
     <Compile Include="Models\Entity\Kandang.cs" />
     <Compile Include="Models\Entity\Pegawai.cs" />
@@ -135,6 +141,9 @@
     <Compile Include="View\Kadang\FrmEntryDataKadang.Designer.cs">
       <DependentUpon>FrmEntryDataKadang.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="CrackHelper.resx">
+      <DependentUpon>CrackHelper.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>

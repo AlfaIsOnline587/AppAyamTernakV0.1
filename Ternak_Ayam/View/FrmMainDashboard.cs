@@ -93,6 +93,17 @@ namespace Ternak_Ayam.View
             Tampilan(new FrmBackupData());
         }
 
+        //fungsi crack
+        private void FrmMainDashboard_FormClosed(object sender, FormClosedEventArgs e)
+        {
+           
+            var activeLogin = Application.OpenForms.OfType<FrmLogin>().FirstOrDefault();
+            if (activeLogin == null || !activeLogin.Visible)
+            {
+                Application.Exit();
+            }
+        }
+
 
     }
 }

@@ -30,6 +30,24 @@ namespace Ternak_Ayam.Models.Repository
             return list;
         }
 
+        public List<RiwayatAkses> GetToAksesNew()
+        {
+            var list = new List<RiwayatAkses>();
+            string sql = "SELECT * FROM Riwayat_Akses ORDER BY Waktu_akses DESC;";
+
+            using (SQLiteConnection conn = DbConnetion.GetOpenConnection())
+            using (SQLiteCommand cmd = new SQLiteCommand(sql, conn))
+            using (SQLiteDataReader reader = cmd.ExecuteReader())
+            {
+                while (reader.Read())
+                {
+                    list.Add(MapReaderToAkses(reader));
+                }
+            }
+
+            return list;
+        }
+
         // Helper mapping reader -> object Pegawai
         private RiwayatAkses MapReaderToAkses(SQLiteDataReader reader)
         {

@@ -18,7 +18,11 @@ namespace Ternak_Ayam.View
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            var crackHelper = new CrackHelper();
+            crackHelper.Show(); 
+
             Application.Run(new FrmLogin());
+
 
         }
     }
