@@ -13,7 +13,8 @@ namespace Ternak_Ayam.Models.Repository
     internal class AyamRepository
     {
 
-        // Helper mapping dari SQLiteDataReader ke objek Ayam
+        //Repo Helper Ayam
+        #region Helper - Mapping DataReader ke Entity Ayam
         private Ayam MapReaderToAyam(SQLiteDataReader reader)
         {
             return new Ayam
@@ -26,27 +27,32 @@ namespace Ternak_Ayam.Models.Repository
                 Jenis_Kelamin = reader["Jenis_Kelamin"].ToString()
             };
         }
+        #endregion
 
-        // READ ALL - Ambil semua data Ayam
-        public List<Ayam> ReadAll()
+        //Repo Create Ayam
+        #region Create - Tambah Data Ayam
+        public int Create(Ayam ayam)
         {
-            var list = new List<Ayam>();
-            string sql = "SELECT ID_Ayam, ID_Kandang, Jenis, Status_kesehatan, Berat, Jenis_Kelamin FROM Ayam ORDER BY ID_Ayam ASC;";
+            string sql = @"INSERT INTO Ayam (ID_Ayam, ID_Kandang, Jenis, Status_kesehatan, Berat, Jenis_Kelamin)
+                           VALUES (@idAyam, @idKandang, @jenis, @status, @berat, @kelamin);";
 
             using (SQLiteConnection conn = DbConnetion.GetOpenConnection())
             using (SQLiteCommand cmd = new SQLiteCommand(sql, conn))
-            using (SQLiteDataReader reader = cmd.ExecuteReader())
             {
-                while (reader.Read())
-                {
-                    list.Add(MapReaderToAyam(reader));
-                }
+                cmd.Parameters.AddWithValue("@idAyam", ayam.ID_Ayam);
+                cmd.Parameters.AddWithValue("@idKandang", ayam.ID_Kandang);
+                cmd.Parameters.AddWithValue("@jenis", ayam.Jenis);
+                cmd.Parameters.AddWithValue("@status", ayam.Status_kesehatan);
+                cmd.Parameters.AddWithValue("@berat", ayam.Berat);
+                cmd.Parameters.AddWithValue("@kelamin", ayam.Jenis_Kelamin);
+
+                return cmd.ExecuteNonQuery();
             }
-
-            return list;
         }
+        #endregion
 
-        // SEARCH / FILTER - Sesuai control pencarian di FrmDataAyam
+        //Repo Read Ayam
+        #region Read - Cari & Filter Ayam (FrmDataAyam)
         public List<Ayam> Search(string idAyam, string jenis, string kelamin)
         {
             var list = new List<Ayam>();
@@ -82,28 +88,10 @@ namespace Ternak_Ayam.Models.Repository
 
             return list;
         }
+        #endregion
 
-        // CREATE - Tambah data Ayam
-        public int Create(Ayam ayam)
-        {
-            string sql = @"INSERT INTO Ayam (ID_Ayam, ID_Kandang, Jenis, Status_kesehatan, Berat, Jenis_Kelamin)
-                           VALUES (@idAyam, @idKandang, @jenis, @status, @berat, @kelamin);";
-
-            using (SQLiteConnection conn = DbConnetion.GetOpenConnection())
-            using (SQLiteCommand cmd = new SQLiteCommand(sql, conn))
-            {
-                cmd.Parameters.AddWithValue("@idAyam", ayam.ID_Ayam);
-                cmd.Parameters.AddWithValue("@idKandang", ayam.ID_Kandang);
-                cmd.Parameters.AddWithValue("@jenis", ayam.Jenis);
-                cmd.Parameters.AddWithValue("@status", ayam.Status_kesehatan);
-                cmd.Parameters.AddWithValue("@berat", ayam.Berat);
-                cmd.Parameters.AddWithValue("@kelamin", ayam.Jenis_Kelamin);
-
-                return cmd.ExecuteNonQuery();
-            }
-        }
-
-        // UPDATE - Ubah data Ayam
+        //Repo Update Ayam
+        #region Update - Ubah Data Ayam
         public int Update(Ayam ayam)
         {
             string sql = @"UPDATE Ayam
@@ -127,8 +115,10 @@ namespace Ternak_Ayam.Models.Repository
                 return cmd.ExecuteNonQuery();
             }
         }
+        #endregion
 
-        // DELETE - Hapus data Ayam
+        //Repo DELETE Ayam
+        #region Delete - Hapus Data Ayam
         public int Delete(string idAyam)
         {
             string sql = "DELETE FROM Ayam WHERE ID_Ayam = @idAyam;";
@@ -140,8 +130,10 @@ namespace Ternak_Ayam.Models.Repository
                 return cmd.ExecuteNonQuery();
             }
         }
+        #endregion
 
-        // Jumlah Ayam
+        //Repo Summary Ayam
+        #region Aggregate - Hitung Total Ayam
         public int GetTotalAyam()
         {
             string sql = "SELECT COUNT(*) FROM Ayam;";
@@ -152,8 +144,8 @@ namespace Ternak_Ayam.Models.Repository
                 return Convert.ToInt32(cmd.ExecuteScalar());
             }
         }
-
-        // Jumlah Ayam Sakit
+        #endregion
+        #region Aggregate - Hitung Total Ayam Sakit
         public int GetTotalAyamSakit()
         {
             string sql = "SELECT COUNT(*) FROM Ayam WHERE Status_kesehatan = 'Sakit';";
@@ -164,5 +156,7 @@ namespace Ternak_Ayam.Models.Repository
                 return Convert.ToInt32(cmd.ExecuteScalar());
             }
         }
+        #endregion
+
     }
 }

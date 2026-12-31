@@ -10,7 +10,6 @@ namespace Ternak_Ayam.Controller
 {
     public class PegawaiController
     {
-
         private readonly PegawaiRepository _repo;
 
         public PegawaiController()
@@ -18,149 +17,101 @@ namespace Ternak_Ayam.Controller
             _repo = new PegawaiRepository();
         }
 
-        // READ ALL - Ambil semua pegawai
+        #region Auth - Login Pegawai
+        public Pegawai Login(string nama, string password)
+        {
+            if (string.IsNullOrWhiteSpace(nama))
+                throw new ArgumentException("Nama tidak boleh kosong.");
+
+            if (string.IsNullOrWhiteSpace(password))
+                throw new ArgumentException("Password tidak boleh kosong.");
+
+            return _repo.Login(nama, password);
+        }
+        #endregion
+
+        #region Create - Tambah Data Pegawai
+        public int Create(Pegawai pegawai)
+        {
+            ValidasiPegawai(pegawai);
+
+            // Cek apakah ID_Pegawai sudah terdaftar agar tidak error duplicate key SQLite
+            if (_repo.ReadById(pegawai.ID_Pegawai) != null)
+                throw new ArgumentException($"ID Pegawai '{pegawai.ID_Pegawai}' sudah digunakan.");
+
+            return _repo.Create(pegawai);
+        }
+        #endregion
+
+        #region Read - Ambil & Cari Data Pegawai
         public List<Pegawai> ReadAll()
         {
             return _repo.ReadAll();
         }
 
-        // READ BY ID - Ambil 1 pegawai
         public Pegawai ReadById(string idPegawai)
         {
             if (string.IsNullOrWhiteSpace(idPegawai))
                 return null;
 
-            return _repo.ReadById(idPegawai.Trim());
+            return _repo.ReadById(idPegawai);
         }
 
-        // SEARCH - Cari pegawai berdasarkan Nama atau ID
         public List<Pegawai> ReadByNama(string keyword)
         {
             if (string.IsNullOrWhiteSpace(keyword))
                 return _repo.ReadAll();
 
-            return _repo.ReadByNama(keyword.Trim());
+            return _repo.ReadByNama(keyword);
         }
+        #endregion
 
-        // CREATE - Tambah pegawai baru dengan validasi
-        public int Create(Pegawai p, out string message)
+        #region Update - Ubah Data Pegawai
+        public int Update(Pegawai pegawai)
         {
-            if (p == null)
-            {
-                message = "Data pegawai tidak boleh kosong.";
-                return 0;
-            }
-
-            if (string.IsNullOrWhiteSpace(p.ID_Pegawai))
-            {
-                message = "ID Pegawai harus diisi.";
-                return 0;
-            }
-
-            if (string.IsNullOrWhiteSpace(p.Nama))
-            {
-                message = "Nama Pegawai harus diisi.";
-                return 0;
-            }
-
-            if (p.Jabatan != "Admin" && p.Jabatan != "Pegawai")
-            {
-                message = "Jabatan harus bernilai 'Admin' atau 'Pegawai'.";
-                return 0;
-            }
-
-            if (string.IsNullOrWhiteSpace(p.Password))
-            {
-                message = "Password harus diisi.";
-                return 0;
-            }
-
-            try
-            {
-                // Cek duplikat ID
-                if (_repo.ReadById(p.ID_Pegawai.Trim()) != null)
-                {
-                    message = "ID Pegawai sudah terdaftar.";
-                    return 0;
-                }
-
-                p.ID_Pegawai = p.ID_Pegawai.Trim();
-                p.Nama = p.Nama.Trim();
-
-                int result = _repo.Create(p);
-                message = result > 0 ? "Data pegawai berhasil disimpan." : "Data pegawai gagal disimpan.";
-                return result;
-            }
-            catch (Exception ex)
-            {
-                message = "Terjadi kesalahan: " + ex.Message;
-                return 0;
-            }
+            ValidasiPegawai(pegawai);
+            return _repo.Update(pegawai);
         }
+        #endregion
 
-        // UPDATE - Ubah data pegawai dengan validasi
-        public int Update(Pegawai p, out string message)
-        {
-            if (p == null || string.IsNullOrWhiteSpace(p.ID_Pegawai))
-            {
-                message = "ID Pegawai harus diisi.";
-                return 0;
-            }
-
-            if (string.IsNullOrWhiteSpace(p.Nama))
-            {
-                message = "Nama Pegawai harus diisi.";
-                return 0;
-            }
-
-            if (p.Jabatan != "Admin" && p.Jabatan != "Pegawai")
-            {
-                message = "Jabatan harus bernilai 'Admin' atau 'Pegawai'.";
-                return 0;
-            }
-
-            if (string.IsNullOrWhiteSpace(p.Password))
-            {
-                message = "Password harus diisi.";
-                return 0;
-            }
-
-            try
-            {
-                p.ID_Pegawai = p.ID_Pegawai.Trim();
-                p.Nama = p.Nama.Trim();
-
-                int result = _repo.Update(p);
-                message = result > 0 ? "Data pegawai berhasil diperbarui." : "Data pegawai tidak ditemukan atau gagal diperbarui.";
-                return result;
-            }
-            catch (Exception ex)
-            {
-                message = "Terjadi kesalahan: " + ex.Message;
-                return 0;
-            }
-        }
-
-        // DELETE - Hapus pegawai
-        public int Delete(string idPegawai, out string message)
+        #region Delete - Hapus Data Pegawai
+        public int Delete(string idPegawai)
         {
             if (string.IsNullOrWhiteSpace(idPegawai))
-            {
-                message = "Pilih data pegawai yang akan dihapus.";
-                return 0;
-            }
+                throw new ArgumentException("Pilih data pegawai yang akan dihapus.");
 
-            try
-            {
-                int result = _repo.Delete(idPegawai.Trim());
-                message = result > 0 ? "Data pegawai berhasil dihapus." : "Data pegawai gagal dihapus.";
-                return result;
-            }
-            catch (Exception ex)
-            {
-                message = "Terjadi kesalahan: " + ex.Message;
-                return 0;
-            }
+            return _repo.Delete(idPegawai);
         }
+        #endregion
+
+        #region Aggregate - Hitung Total Pegawai
+        public int GetTotalPegawai()
+        {
+            return _repo.GetTotalPegawai();
+        }
+        #endregion
+
+        #region Helper - Validasi Input Pegawai
+        private void ValidasiPegawai(Pegawai pegawai)
+        {
+            if (pegawai == null)
+                throw new ArgumentNullException(nameof(pegawai));
+
+            if (string.IsNullOrWhiteSpace(pegawai.ID_Pegawai))
+                throw new ArgumentException("ID Pegawai tidak boleh kosong.");
+
+            if (string.IsNullOrWhiteSpace(pegawai.Nama))
+                throw new ArgumentException("Nama pegawai tidak boleh kosong.");
+
+            if (string.IsNullOrWhiteSpace(pegawai.Jabatan))
+                throw new ArgumentException("Jabatan harus dipilih atau diisi.");
+
+            if (string.IsNullOrWhiteSpace(pegawai.Password))
+                throw new ArgumentException("Password tidak boleh kosong.");
+        }
+        #endregion
+
+
     }
 }
+

@@ -15,6 +15,6 @@ namespace Ternak_Ayam.Models.Entity
         public double Berat { get; set; }
         public string Jenis_Kelamin { get; set; } = string.Empty; // 'jantan' | 'betina'
 
-        public Kandang Kandang { get; set; }
+         private Kandang Kandang { get; set; }
     }
 }

@@ -24,7 +24,7 @@ namespace Ternak_Ayam.View.Ayam
 
         private List<string> AmbilDaftarKandang()
         {
-            return kandangController.ReadAll().Select(k => k.ID_Kandang).ToList();
+            return kandangController.GetAll().Select(k => k.ID_Kandang).ToList();
         }
 
         public FrmDataAyam()
@@ -78,7 +78,7 @@ namespace Ternak_Ayam.View.Ayam
             {
                 if (frm.ShowDialog() == DialogResult.OK)
                 {
-                    LoadData(); // Refresh DataGridView setelah berhasil simpan
+                    LoadData(); 
                 }
             }
         }
@@ -91,7 +91,7 @@ namespace Ternak_Ayam.View.Ayam
                 {
                     if (frm.ShowDialog() == DialogResult.OK)
                     {
-                        LoadData(); // Refresh DataGridView setelah berhasil update
+                        LoadData(); 
                     }
                 }
             }
@@ -132,7 +132,7 @@ namespace Ternak_Ayam.View.Ayam
 
         private void dgvAyam_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
-            // Biarkan kosong atau gunakan sesuai kebutuhan
+           
         }
     }
 }

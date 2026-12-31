@@ -21,7 +21,7 @@ namespace Ternak_Ayam.Controller
         // READ ALL - Ambil semua data ayam
         public List<Ayam> ReadAll()
         {
-            return _repo.ReadAll();
+            return _repo.Search("", "", "");
         }
 
         // SEARCH / FILTER - Cari berdasarkan ID, jenis, dan kelamin

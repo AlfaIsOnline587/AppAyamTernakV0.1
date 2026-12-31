@@ -34,7 +34,7 @@ namespace Ternak_Ayam.View
                 if (user != null)
                 {
                     UserSession.SetUser(user);
-
+                    authConttroler.CatatAkses(user.ID_Pegawai);
                     FrmMainDashboard frmMain = new FrmMainDashboard();
                     frmMain.Show();
                     this.Hide();

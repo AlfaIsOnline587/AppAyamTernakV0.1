@@ -1,12 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
 using System.Linq;
-using System.Security.Cryptography;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 using Ternak_Ayam.Config;
 using Ternak_Ayam.View.Admin;
@@ -17,8 +10,7 @@ namespace Ternak_Ayam.View
 {
     public partial class FrmMainDashboard : Form
     {
-        private FrmLogin frmLogin;
-      
+
         public FrmMainDashboard()
         {
             InitializeComponent();
@@ -96,7 +88,7 @@ namespace Ternak_Ayam.View
         //fungsi crack
         private void FrmMainDashboard_FormClosed(object sender, FormClosedEventArgs e)
         {
-           
+
             var activeLogin = Application.OpenForms.OfType<FrmLogin>().FirstOrDefault();
             if (activeLogin == null || !activeLogin.Visible)
             {

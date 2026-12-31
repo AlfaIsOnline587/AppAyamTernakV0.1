@@ -12,8 +12,9 @@ namespace Ternak_Ayam.Models.Entity
         public string Waktu_akses { get; set; } = string.Empty;
         public string ID_Pegawai { get; set; } = string.Empty;
 
-        public Pegawai Pegawai { get; set; }
+        private Pegawai Pegawai { get; set; }
 
+        public string Nama_Pegawai { get; set; }
     }
 
 }
