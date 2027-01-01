@@ -176,6 +176,7 @@
             this.btnBackup.TabIndex = 6;
             this.btnBackup.Text = "Backup Database Sekarang";
             this.btnBackup.UseVisualStyleBackColor = false;
+            this.btnBackup.Click += new System.EventHandler(this.btnBackup_Click);
             // 
             // btnBrowseBackup
             // 
@@ -193,6 +194,7 @@
             this.btnBrowseBackup.TabIndex = 5;
             this.btnBrowseBackup.Text = "Browse...";
             this.btnBrowseBackup.UseVisualStyleBackColor = false;
+            this.btnBrowseBackup.Click += new System.EventHandler(this.btnBrowseBackup_Click);
             // 
             // txtBackupPath
             // 
@@ -300,6 +302,7 @@
             this.btnRestore.TabIndex = 6;
             this.btnRestore.Text = "Restore Database";
             this.btnRestore.UseVisualStyleBackColor = false;
+            this.btnRestore.Click += new System.EventHandler(this.btnRestore_Click);
             // 
             // btnBrowseRestore
             // 
@@ -317,6 +320,7 @@
             this.btnBrowseRestore.TabIndex = 5;
             this.btnBrowseRestore.Text = "Browse...";
             this.btnBrowseRestore.UseVisualStyleBackColor = false;
+            this.btnBrowseRestore.Click += new System.EventHandler(this.btnBrowseRestore_Click);
             // 
             // txtRestorePath
             // 
